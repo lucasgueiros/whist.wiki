@@ -1,0 +1,5 @@
+Com certeza a atividade lúdica é aspecto importantíssimo no incremento da qualidade de vida de qualquer ser humano. Há, além disso, jogos que utilizam a mente e podem aumentar a capacidade de raciocínio do jogador. Entre os Jogos da Mente encontra-se o Xadrez, Damas, Go o Bridge. Este último jogo, conhecido como “Xadrez do baralho”, pode ser jogado online mas é pouco conhecido em vários grupos sociais, além de ser difícil de aprender.
+
+Estudando a história do jogo de bridge, percebeu-se que ele derivou do antigo jogo europeu Whist que tem vários elementos similares e é mais simples para aprender, o que se mostra como ótima oportunidade para facilitar o aprendizado do Bridge e popularizar este jogo.
+
+Entretanto, não existem grandes sites para jogar Whist online, sequer para aprender, e muito menos em português. Pensando nisso, propusemos o desenvolvimento de uma plataforma web para jogar e aprender Whist,  especialmente na modalidade duplicada.
